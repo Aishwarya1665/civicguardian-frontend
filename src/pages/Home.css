@@ -1,0 +1,184 @@
+/* Hero Section (existing) */
+.home-container {
+    height: 100vh;
+    width: 100%;
+    display: flex;
+    justify-content: flex-start;
+    align-items: center;
+    padding-left: 50px;
+    background-size: cover;
+    background-position: center;
+}
+
+.home-content {
+    background-color: rgba(255, 255, 255, 0.85);
+    padding: 40px 50px;
+    border-radius: 12px;
+    max-width: 500px;
+    transform: translateX(-100%);
+    animation: slideIn 1s forwards;
+}
+
+.home-content h1 {
+    font-size: 48px;
+    font-weight: bold;
+    margin-bottom: 20px;
+    color: #000000;
+}
+
+.home-content p {
+    font-size: 20px;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+.home-content button {
+    padding: 15px 30px;
+    font-size: 18px;
+    background-color: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.home-content button:hover {
+    transform: scale(2.05);
+}
+
+@keyframes slideIn {
+    to {
+        transform: translateX(0);
+    }
+}
+
+/* Feature Sections */
+.features-container {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    padding: 80px 50px;
+    background-color: #f5f5f5;
+    gap: 30px;
+}
+
+.feature-card {
+    background-color: white;
+    flex: 1 1 250px;
+    max-width: 300px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+    text-align: center;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.feature-card h2 {
+    font-size: 24px;
+    margin-bottom: 15px;
+    color: #2563eb;
+}
+
+.feature-card p {
+    font-size: 16px;
+    color: #333333;
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+.feature-card svg {
+    margin-bottom: 15px;
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateY(50px);
+        opacity: 0;
+    }
+    to {
+        transform: translateY(0);
+        opacity: 1;
+    }
+}
+
+.feature-card {
+    opacity: 0; /* start hidden */
+    animation: slideUp 0.8s forwards;
+    animation-delay: 0.2s; /* delay for smooth stagger effect */
+}
+.feature-card:nth-child(2) {
+    animation-delay: 0.4s;
+}
+.feature-card:nth-child(3) {
+    animation-delay: 0.6s;
+}
+
+/* Responsive layout */
+@media (max-width: 900px) {
+    .features-container {
+        flex-direction: column;
+        align-items: center;
+    }
+    .home-container {
+        padding-left: 20px;
+    }
+    .home-content {
+        max-width: 90%;
+        padding: 30px 20px;
+    }
+}
+
+.announcements-section {
+    margin: 50px auto;
+    padding: 30px;
+    max-width: 1000px;
+    background-color: #f9f9f9;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.announcements-section h2 {
+    text-align: center;
+    margin-bottom: 20px;
+    color: #2563eb;
+}
+
+.announcements-container {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.announcement-card {
+    background: #ffffff;
+    border-radius: 8px;
+    padding: 15px 20px;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.05);
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.announcement-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.announcement-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.announcement-date {
+    font-size: 0.9rem;
+    color: #555;
+}
+
+.announcement-category {
+    color: #2563eb;
+    font-weight: bold;
+    margin: 5px 0;
+}
